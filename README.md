@@ -78,6 +78,6 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 
 ## Purchase
 
-Browse DitroniX boards and accessories through the online shop or eBay store.
+Check the DitroniX website and eBay store for availability of the GEM S2/S3 Turbo retrofit kit.
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
