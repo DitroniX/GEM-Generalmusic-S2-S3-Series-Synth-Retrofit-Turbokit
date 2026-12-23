@@ -9,7 +9,7 @@ Use this folder to explore the code and firmware for **GEM S2/S3 Retrofit**. Cho
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gem/) · [Discussions](https://github.com/DitroniX/GEM-Generalmusic-S2-S3-Series-Synth-Retrofit-Turbokit/discussions)
+[Project overview](https://docs.ditronix.net/projects/gem/) · [Board updates](https://docs.ditronix.net/projects/gem/Updates) · [Discussions](https://github.com/DitroniX/GEM-Generalmusic-S2-S3-Series-Synth-Retrofit-Turbokit/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Example index
