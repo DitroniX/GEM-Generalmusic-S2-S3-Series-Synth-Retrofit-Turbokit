@@ -2,6 +2,16 @@
 
 Firmware images and supporting files for this repository.
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **GEM S2/S3 Retrofit**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/gem/) · [Discussions](https://github.com/DitroniX/GEM-Generalmusic-S2-S3-Series-Synth-Retrofit-Turbokit/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Example index
 
 \r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\nRead the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
@@ -55,4 +65,3 @@ This tree lists the firmware and example areas in this repository.
 ```text
 Code/
 ```
-
